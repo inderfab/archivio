@@ -91,6 +91,7 @@
         <thead><tr><th>Werkzeug</th><th>Was es tut</th><th>Wirkung</th></tr></thead>
         <tbody>
           <tr><td><code>search</code></td><td>Volltextsuche in Dokumenten, Mails, Datei- und Ordnernamen, optional auf ein Projekt eingeschränkt. Jeder Treffer hat eine ID.</td><td>nur lesend</td></tr>
+          <tr><td><code>analyze</code></td><td>Zählt und listet Dateien ohne Text, zum Beispiel Pläne pro Projekt und Jahr, in einem Aufruf statt vieler Suchen. Gezählt wird nur, was für Claude freigegeben ist.</td><td>nur lesend</td></tr>
           <tr><td><code>read_document</code></td><td>Lädt den Text eines gefundenen Dokuments in Blöcken von 8000 Zeichen in die Unterhaltung, auf Wunsch Block für Block bis zum ganzen Dokument, zum Lesen, Zusammenfassen oder Beantworten von Fragen.</td><td>nur lesend</td></tr>
           <tr><td><code>list_folder</code></td><td>Listet den Inhalt eines Ordners in einem freigegebenen Projekt. Gesperrte, vom Scan ausgeschlossene und ignorierte Einträge sowie Normen erscheinen nicht.</td><td>nur lesend</td></tr>
           <tr><td><code>open_file</code></td><td>Öffnet eine Datei in der zugehörigen App auf dem eigenen Mac.</td><td>nur lesend</td></tr>
